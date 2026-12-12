@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mission7-teams"
+version = "0.1.0"
+description = "AI Agentathon Mission 7 - Multi-Agent Systems with LangGraph"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0.10",
+    "langchain>=1.3,<2.0",
+    "langchain-core>=1.2.17",
+    "langchain-deepseek>=1.0.1,<2.0",
+    "langchain-groq>=1.0,<2.0",
+    "python-dotenv>=1.2.2",
+    "pydantic>=2.12,<3.0",
+    "typing_extensions>=4.15.0",
+    "grandalf>=0.8",
+    "gradio>=6.9.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "requests>=2.31",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+package = false
